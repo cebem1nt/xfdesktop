@@ -179,7 +179,10 @@ init_for_wayland(XfdesktopIconViewHolder *holder, GtkAccelGroup *accel_group) {
     gtk_layer_set_anchor(GTK_WINDOW(holder->container), GTK_LAYER_SHELL_EDGE_BOTTOM, TRUE);
     gtk_layer_set_anchor(GTK_WINDOW(holder->container), GTK_LAYER_SHELL_EDGE_LEFT, TRUE);
     gtk_layer_set_anchor(GTK_WINDOW(holder->container), GTK_LAYER_SHELL_EDGE_RIGHT, TRUE);
-    gtk_layer_set_keyboard_mode(GTK_WINDOW(holder->container), GTK_LAYER_SHELL_KEYBOARD_MODE_ON_DEMAND);
+
+    // Makes new spawned window not take the focus on Hyprland.
+    // gtk_layer_set_keyboard_mode(GTK_WINDOW(holder->container), GTK_LAYER_SHELL_KEYBOARD_MODE_ON_DEMAND);
+    
     gtk_layer_set_namespace(GTK_WINDOW(holder->container), "desktop-icons");
 
     g_signal_connect(holder->container, "button-press-event",

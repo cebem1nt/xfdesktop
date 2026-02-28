@@ -78,3 +78,4 @@ src/xfdesktop-trash-proxy.c
 src/xfdesktop-trash-proxy.h
 tests/test-icon-position-parsing
 tests/test-icon-position-saving
+.cache
